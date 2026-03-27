@@ -1,0 +1,5 @@
+{
+  "name": "Fluência Leitora - PIPA (Analógico Digital)",
+  "description": "Interactive dashboard for managing student reading fluency, calculating IFL, and monitoring class vulnerability metrics.",
+  "requestFramePermissions": []
+}
